@@ -13,7 +13,7 @@ The backend system is built using Node.js with Express.js framework, connecting 
 
 ### Project Structure
 
-server/
+server/                                                                                                                                                        
 ├── config/                                                                                                                                                  
 │   └── db.js         # Database configuration                                                                                                                   
 ├── uploads/          # Directory for file uploads                                                                                                                  
