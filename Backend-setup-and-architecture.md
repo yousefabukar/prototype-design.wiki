@@ -26,6 +26,7 @@ server/
 1. Install Dependencies:
 ```bash
 npm install express mysql2 cors multer dotenv
+```
 
 2. Database Configuration (db.js):
 ```javascript
@@ -42,6 +43,7 @@ const connection = mysql.createConnection({
 });
 
 export default connection.promise();
+```
 
 3. Environmental Variables (.env)
 ```env
@@ -50,10 +52,12 @@ DB_USER=root
 DB_PASSWORD=your_password
 DB_NAME=submissions_management
 PORT=3000
+```
 
 4. Create uploads directory:
 ```bash
 mkdir uploads
+```
 
 ## Database Schema
 
@@ -69,6 +73,7 @@ CREATE TABLE assignments (
     memory_value INT NOT NULL,
     PRIMARY KEY (assignment_id)
 );
+```
 
 ### Student submission table
 ```sql
@@ -82,8 +87,10 @@ CREATE TABLE assignments (
     memory_value INT NOT NULL,
     PRIMARY KEY (assignment_id)
 );
+```
 
 ## Running the server
 ```bash
 node index.js
+```
 
