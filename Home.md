@@ -4,7 +4,7 @@ Welcome to our project's documentation wiki! Here you'll find comprehensive info
 
 ## Table of Contents
 - [Backend Architecture](./Backend-Architecture)
-- [Project Structure](./Project-Structure)
+- [Project Structure](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#project-structure)
 - [LibContainer Setup](./LibContainer-Setup)
 
 
