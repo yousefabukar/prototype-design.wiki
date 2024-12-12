@@ -13,14 +13,13 @@ The backend system is built using Node.js with Express.js framework, connecting 
 
 ### Project Structure
 
-•server/
-    •config/
-        •db.js         # Database configuration
-    •uploads/          # Directory for file uploads
-    •index.js         # Main server file
-    •package.json     # Dependencies and scripts
-    •.env            # Environment variables
-
+server/
+├── config/                                                                                                                                                  
+│   └── db.js         # Database configuration                                                                                                                   
+├── uploads/          # Directory for file uploads                                                                                                                  
+├── index.js         # Main server file                                                                                                                            
+├── package.json     # Dependencies and scripts                                                                                                                         
+└── .env            # Environment variables                                                                                                                     
 ### Installation and Setup
 
 1. Install Dependencies:
