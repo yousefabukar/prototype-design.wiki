@@ -1,4 +1,4 @@
-# Project Documentation Wiki
+# Project Documentation for Prototype Design
 
 Welcome to our project's documentation wiki! Here you'll find comprehensive information about our backend architecture, system setup, and container implementation.
 
