@@ -3,7 +3,7 @@
 Welcome to our project's documentation wiki! Here you'll find comprehensive information about our backend architecture, system setup, and container implementation.
 
 ## Table of Contents
-- [Backend Architecture](./Backend-Architecture)
+- [Backend Architecture](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#backend-architecture)
 - [Project Structure](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#project-structure)
 - [LibContainer Setup](./LibContainer-Setup)
 
