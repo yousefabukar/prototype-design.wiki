@@ -5,7 +5,7 @@ Welcome to our project's documentation wiki! Here you'll find comprehensive info
 ## Table of Contents
 - [Backend Architecture](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#backend-architecture)
 - [Project Structure](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#project-structure)
-- [LibContainer Setup](https://github.com/yousefabukar/prototype-design/wiki/libcontainer:-Using-libcontainer-from-Node.js)
+- [LibContainer Setup and creating images](https://github.com/yousefabukar/prototype-design/wiki/libcontainer:-Using-libcontainer-from-Node.js)
 
 
 ## Quick Start
