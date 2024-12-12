@@ -6,7 +6,7 @@ Welcome to our project's documentation wiki! Here you'll find comprehensive info
 - [Backend Architecture](./Backend-Architecture)
 - [Project Structure](./Project-Structure)
 - [LibContainer Setup](./LibContainer-Setup)
-- [Environment Configuration](./Environment-Configuration)
+
 
 ## Quick Start
 To get started with the project, make sure to:
