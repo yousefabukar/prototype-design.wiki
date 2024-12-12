@@ -5,7 +5,7 @@ Welcome to our project's documentation wiki! Here you'll find comprehensive info
 ## Table of Contents
 - [Backend Architecture](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#backend-architecture)
 - [Project Structure](https://github.com/yousefabukar/prototype-design/wiki/Backend-setup-and-architecture#project-structure)
-- [LibContainer Setup](./LibContainer-Setup)
+- [LibContainer Setup](https://github.com/yousefabukar/prototype-design/wiki/libcontainer:-Using-libcontainer-from-Node.js)
 
 
 ## Quick Start
@@ -46,7 +46,3 @@ npm install
 cp .env.example .env
 # Configure your .env file
 npm run dev
-
-# Contents
-* To view documentation for the Javascript bindings to `libcontainer`, see [this wiki page](https://github.com/yousefabukar/prototype-design/wiki/libcontainer:-Using-libcontainer-from-Node.js).
-* To see how to create your own image for use with `libcontainer`, see [this wiki page](https://github.com/yousefabukar/prototype-design/wiki/libcontainer:-Creating-an-image).
